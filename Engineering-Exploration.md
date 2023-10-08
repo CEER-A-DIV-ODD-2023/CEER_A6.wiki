@@ -1,2 +1,1 @@
-#Introduction
-\n Team Name: A6
+# Introduction
