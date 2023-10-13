@@ -1,6 +1,5 @@
 # Need Statement
-AUTOMATIC SORTING MACHINE 
-#2.1 Question And Answer 
+Scrap dealer wants a machine to sort different scrap materials 
 | Sl no | Questions | Answer | Objective | Function | Constraint |
 |-------|-----------|--------|-----------|----------|------------|
 | 1 | What is your need ?| Scrap sorting machine | Yes | | |
