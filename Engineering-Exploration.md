@@ -1,6 +1,6 @@
 # Group A6
-## Team Details 
-### Mentor : Ramesh Katti 
+Team Details 
+Mentor : Ramesh Katti 
 | Sl no | name of the student | Branch | Address | Photo |
 |-------|---------------------|--------|---------|-------|
 | 1 | Amruta Chandrashekar Gaitonde | Belgaum |
