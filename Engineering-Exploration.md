@@ -1,4 +1,6 @@
-# Group A6
+# Introduction
+Team Number : A6
+
 Mentor : Ramesh Katti 
 
 Team Details 
