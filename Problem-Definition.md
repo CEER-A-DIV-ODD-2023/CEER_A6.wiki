@@ -26,7 +26,7 @@ Scrap dealer wants a machine to sort different scrap materials
 | 2 | The machine should sort magnetic metals and non metals |
 | 3 | The machine should be protected from voltage spikes and drops |
 | 4 | The machine should bear less maintenance |
-## Problem Definition(V1.2)
+## Problem Definition 1.1
 To design the automatic sorting machine which can sort metals and non metals whose price shouldn't exceed rs 3000
 and it's weight should not be more than 4kg. and the machine should be made up of accraylic sheet and the conveyer belt should be made up of rubber. The machine should sort the materials at minimum speed of 100gms/min and it should be user friendly
 ## Identifying the Client Functions
@@ -35,7 +35,7 @@ and it's weight should not be more than 4kg. and the machine should be made up o
 | 1 | The machine should be user friendly |
 | 2 | The machine should have on/off indicator light |
 | 3 | The machine should sort different materials in separate containers |
-# Problem Definition(v1.3)
+# Problem Definition 1.2
 To design the efficient and affordable sorting machine that can automatically sort materials
 like magnetic metals (Iron nickel cobalt) and non metals with a user friendly interface with
 
