@@ -8,7 +8,8 @@ Need Statement :
 Team Details 
 | Sl no | Name of the student | Branch | Address | Photo |
 |-------|---------------------|--------|---------|-------|
-| 1 | Amruta Gaitonde | Chemical | Belagavi |![1697388515259 (3)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A6/assets/146185771/b1bf5e13-1c46-417e-93b4-4ab3bbdfd2f8)
+| 1 | Amruta Gaitonde | Chemical | Belagavi |![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A6/assets/146185498/cabb12c3-fb7f-4499-9519-7ff917344a22)|
 | 2 | Sujeet Basavaraj Koppad | Civil | 
-| 3 | Bin Yamin Kittur |  Mechanical  | Dandeli |
-| 4 | Saraswati Dodamani | Civil | |![IMG-20231016-WA0001 (2)](https://github.com/CEER-A-DIV-ODD-2023/CEER_A6/assets/146185771/41ca5e8e-cfb4-4fe8-b3c1-bd9c81ab65d8)
+| 3 | Bin Yamin Kittur |  Mechanical  | Dandeli |![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A6/assets/146185498/d0e8e9ad-1925-4ed9-b976-111c65c0cfd4)|
+| 4 | Saraswati Dodamani | Civil | |![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A6/assets/146185498/727ad13b-31f9-4b5f-8e84-f69650bd45d9)|
+
