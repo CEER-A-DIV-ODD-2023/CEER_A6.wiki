@@ -7,7 +7,7 @@ Scrap dealer wants a machine to sort different scrap materials
 | 3 | How should be the functioning? | Should be semi automatic | Yes | | |
 | 4 | What should be the colour of the machine? | Black | Yes | | |
 | 5 | What material should the machine sort? | Metals and non metals | | Yes | |
-| 6 | What is the durability of the motor ? | 1Year | ||| Yes |
+| 6 | 
 | 7 | Do you want the machine to be fixed ? | Portable ||| Yes |
 | 8 | Do you want the machine to be user friendly ? | Yes | | Yes ||
 | 9 | Do you want on/off indication light ? | Yes || Yes ||
