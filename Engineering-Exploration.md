@@ -3,7 +3,7 @@ Team Number : A6
 
 Mentor : Ramesh Katti
 
-Need Statement :  
+Need Statement : Scrap dealer wants a machine to sort different scrap materials  
 
 Team Details 
 | Sl no | Name of the student | Branch | Address | Photo |
