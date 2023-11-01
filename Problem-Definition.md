@@ -2,11 +2,11 @@
 Scrap dealer wants a machine to sort different scrap materials 
 | Sl no | Questions | Answer | Objective | Function | Constraint |
 |-------|-----------|--------|-----------|----------|------------|
-| 1 | What is your need ?| Scrap sorting machine | Yes | | |
-| 2 | What type of materials do you want to sort? | Metals and non metals | Yes |||
-| 3 | Under what budget do you need scrap sorting machine? | Under 3000 | | | Yes |
-| 4 | What is the size of the machine ? | 2ft*2ft*2ft | | | Yes |
-| 5 | What is the weight of the machine ? | Approx 4kg || | Yes |
+| 1 | What is the budget? | Rs3000 | | | Yes |
+| 2 | What should be the size of the machine? | 2 cubic ft | | | Yes |
+| 3 | How should be the functioning? | Should be semi automatic | Yes | | |
+| 4 | What should be the colour of the machine? | Black | Yes | | |
+| 5 | What material should the machine sort? | Metals and non metals | | Yes | |
 | 6 | What is the durability of the motor ? | 1Year | ||| Yes |
 | 7 | Do you want the machine to be fixed ? | Portable ||| Yes |
 | 8 | Do you want the machine to be user friendly ? | Yes | | Yes ||
