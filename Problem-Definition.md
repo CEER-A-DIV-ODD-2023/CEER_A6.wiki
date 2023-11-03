@@ -19,7 +19,7 @@ Scrap dealer wants a machine to sort different scrap materials
 | 15 | How should the usage be? | User-friendly | Yes | | |
 | 16 | How much efficient should the machine be? | Highly efficient | Yes | | |
 | 17 | How much time should the machine run? | Minimum 4hrs | | | Yes |
-| 18 | What capacity the machine should hold? | Minimum 2kg | | | Yes |
+| 18 | What capacity the machine should hold? | Minimum 1kg | | | Yes |
 
 ### Problem Definition 1.1
 Manufacturing of an Automatic sorting machine which is portable, performs sorting of waste materials like metals and non metals and the size of the machine should not exceed 2 cubic feet and the budget should be within the range of Rs.3000.
@@ -35,8 +35,32 @@ Manufacturing of an Automatic sorting machine which is portable, performs sortin
 
 ### Identifying Clients Objectives
 | Sl.no. | Objectives |
-|-------|------------------------------|
-| 1 | 
+|-------|----------------------|
+| 1 | Semiautomatic |
+| 2 | Low Maintenance |
+| 3 | Minimum sensors |
+| 4 | Portable |
+| 5 | Less Power Consumption |
+| 6 | Highly Efficient |
+
+
+### Identify Constraints 
+| Sl.no. | Constraints |
+|--------|---------------------|
+| 1 | Cost should be within the budget of Rs.3000 |
+| 2 | Size should be 2 cubic ft |
+| 3 | Weight should be approximately under 4kg |
+| 4 | Machine should run maximum for 4hrs |
+| 5 | Machine should hold the weight 1kg | 
+
+
+### Establish Functions 
+|Sl.no. | Functions |
+| 1 | Machine should sort metals and non-metals |
+| 2 | Machine should be dumped in container |
+| 3 |
+ 
+ 
  
 ### 2.2 Identifing the Client Objectives
 | sl no | Objectives | 
