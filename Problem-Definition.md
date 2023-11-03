@@ -1,7 +1,7 @@
 # Need Statement
 Scrap dealer wants a machine to sort different scrap materials 
 | Sl no | Questions | Answer | Objective | Function | Constraint |
-|-------|-----------------------|--------|-----------|----------|------------|
+|-------|-----------------------------|---------------------|------|------|------|
 | 1 | What is the budget? | Rs3000 | | | Yes |
 | 2 | What should be the size of the machine? | 2 cubic ft | | | Yes |
 | 3 | How should be the functioning? | Should be semi automatic | Yes | | |
