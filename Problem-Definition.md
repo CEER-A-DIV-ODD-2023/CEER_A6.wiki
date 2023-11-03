@@ -17,8 +17,9 @@ Scrap dealer wants a machine to sort different scrap materials
 | 13 | Should the machine be portable or fixed? | Portable | Yes | | |
 | 14 | What should be the power consumption? | Zero or less power consumption | Yes | | |
 | 15 | How should the usage be? | User-friendly | Yes | | |
-| 16 | 
-| 17 | 
+| 16 | How much efficient should the machine be? | Highly efficient | Yes | | |
+| 17 | How much time should the machine run? | Minimum 4hrs | | | Yes |
+| 18 | What capacity the machine should hold? | Minimum 2kg | | | Yes |
 ### 2.2 Identifing the Client Objectives
 | sl no | Objectives | 
 |-------|------------|
