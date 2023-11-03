@@ -7,18 +7,18 @@ Scrap dealer wants a machine to sort different scrap materials
 | 3 | How should be the functioning? | Should be semi automatic | Yes | | |
 | 4 | What should be the colour of the machine? | Black | Yes | | |
 | 5 | What material should the machine sort? | Metals and non metals | | Yes | |
-| 6 | 
-| 7 | Do you want the machine to be fixed ? | Portable ||| Yes |
-| 8 | Do you want the machine to be user friendly ? | Yes | | Yes ||
-| 9 | Do you want on/off indication light ? | Yes || Yes ||
-| 10 | Do you want the indicator after completing of sorting ? | Yes || Yes |
-| 11 | What should be the colour of the machine ? | Black ||| Yes |
-| 12 | What type of conveyer belt do you need ? | Rubber ||| Yes |
-| 13 | What type of machine do you need ? | Semi Automatic||| Yes |
-| 14 | How much time should the machine work ? | Minimum 15 Mins ||| Yes |
-| 15 | How much quantity do you want the machine to sort ? | 100gms/min ||| Yes |
-| 16 | What materials do you want to separate ? | Metals and non Metals | Yes |||
-| 17 | Do you want to collect the sorted scrap ? | we need only magnetic metals and non metals ||| Yes | 
+| 6 | What should be the weight of the machine? | approximately 4kg | | | Yes |
+| 7 | Where should be the waste dumped? | In the container | | Yes | |
+| 8 | How should the indicators be? | LED bulb bep | | Yes | |
+| 9 | How should be the maintenance of the machine? | Low maintenance | Yes | | |
+| 10 | How much sensors should the machine contain? | Minimum sensors | Yes | | | 
+| 11 | How should be the operating system? | Manually/automatic | | Yes | | 
+| 12 | Should is have any alerts? | When the machine is overloaded | | Yes | | 
+| 13 | Should the machine be portable or fixed? | Portable | Yes | | |
+| 14 | What should be the power consumption? | Zero or less power consumption | Yes | | |
+| 15 | How should the usage be? | User-friendly | Yes | | |
+| 16 | 
+| 17 | 
 ### 2.2 Identifing the Client Objectives
 | sl no | Objectives | 
 |-------|------------|
