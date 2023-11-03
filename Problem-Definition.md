@@ -56,6 +56,7 @@ Manufacturing of an Automatic sorting machine which is portable, performs sortin
 
 ### Establish Functions 
 |Sl.no. | Functions |
+|-------|-----------------------------------|
 | 1 | Machine should sort metals and non-metals |
 | 2 | Machine should be dumped in container |
 | 3 |
