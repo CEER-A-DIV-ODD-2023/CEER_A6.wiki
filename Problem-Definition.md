@@ -27,6 +27,16 @@ Manufacturing of an Automatic sorting machine which is portable, performs sortin
 ### Basic Survey and Requirements
 | Sl.no.| Observation from Survey | Requirements |
 |-------|-------------------|-------------------------|
+| 1 | Cost | Should not exceed the budget of Rs.3000 |
+| 2 | Size | Should be 2 cubic ft |
+| 3 | Weight | Machine should be light weight |
+| 4 | Sorting | Machine should sort one material at a time |
+
+
+### Identifying Clients Objectives
+| Sl.no. | Objectives |
+|-------|------------------------------|
+| 1 | 
  
 ### 2.2 Identifing the Client Objectives
 | sl no | Objectives | 
