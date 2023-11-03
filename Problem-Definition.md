@@ -25,8 +25,8 @@ Scrap dealer wants a machine to sort different scrap materials
 Manufacturing of an Automatic sorting machine which is portable, performs sorting of waste materials like metals and non metals and the size of the machine should not exceed 2 cubic feet and the budget should be within the range of Rs.3000.
 
 ### Basic Survey and Requirements
-|Sl.no.| Observation from Survey | Requirements |
-
+| Sl.no.| Observation from Survey | Requirements |
+|-------|-------------------|-------------------------|
  
 ### 2.2 Identifing the Client Objectives
 | sl no | Objectives | 
