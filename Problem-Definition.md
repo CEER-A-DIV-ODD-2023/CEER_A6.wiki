@@ -9,7 +9,7 @@ Scrap dealer wants a machine to sort different scrap materials
 | 5 | What material should the machine sort? | Metals and non metals | | Yes | |
 | 6 | What should be the weight of the machine? | approximately 4kg | | | Yes |
 | 7 | Where should be the waste dumped? | In the container | | Yes | |
-| 8 | How should the indicators be? | LED bulb bep | | Yes | |
+| 8 | How should the indicators be? | LED bulb beap | | Yes | |
 | 9 | How should be the maintenance of the machine? | Low maintenance | Yes | | |
 | 10 | How much sensors should the machine contain? | Minimum sensors | Yes | | | 
 | 11 | How should be the operating system? | Manually/automatic | | Yes | | 
@@ -20,6 +20,13 @@ Scrap dealer wants a machine to sort different scrap materials
 | 16 | How much efficient should the machine be? | Highly efficient | Yes | | |
 | 17 | How much time should the machine run? | Minimum 4hrs | | | Yes |
 | 18 | What capacity the machine should hold? | Minimum 2kg | | | Yes |
+
+### Problem Definition 1.1
+Manufacturing of an Automatic sorting machine which is portable, performs sorting of waste materials like metals and non metals and the size of the machine should not exceed 2 cubic feet and the budget should be within the range of Rs.3000.
+
+### Basic Survey and Requirements
+
+ 
 ### 2.2 Identifing the Client Objectives
 | sl no | Objectives | 
 |-------|------------|
