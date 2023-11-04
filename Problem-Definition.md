@@ -95,3 +95,11 @@ like magnetic metals (Iron nickel cobalt) and non metals with a user friendly in
   * e) Userfriendly
 3. Functions :
   * a) On/off indication
+
+# MORPHOLOGICAL CHART
+|Serial No.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
+|----------|------------|-------|-------|-------|-------|
+|1.|||||
+|2.||||| |
+|3.| | | | |
+|4.| |||||
