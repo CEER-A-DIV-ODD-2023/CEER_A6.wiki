@@ -62,39 +62,9 @@ Manufacturing of an Automatic sorting machine which is portable, performs sortin
 | 3 |
  
  
- 
-### 2.2 Identifing the Client Objectives
-| sl no | Objectives | 
-|-------|------------|
-| 1 | The hardware scrap sorting machine |
-| 2 | The machine should sort magnetic metals and non metals |
-| 3 | The machine should be protected from voltage spikes and drops |
-| 4 | The machine should bear less maintenance |
-## Problem Definition 1.1
-To design the automatic sorting machine which can sort metals and non metals whose price shouldn't exceed rs 3000
-and it's weight should not be more than 4kg. and the machine should be made up of accraylic sheet and the conveyer belt should be made up of rubber. The machine should sort the materials at minimum speed of 100gms/min and it should be user friendly
-## Identifying the Client Functions
-| sl no | Functions |
-|-------|-----------|
-| 1 | The machine should be user friendly |
-| 2 | The machine should have on/off indicator light |
-| 3 | The machine should sort different materials in separate containers |
-# Problem Definition 1.2
-To design the efficient and affordable sorting machine that can automatically sort materials
-like magnetic metals (Iron nickel cobalt) and non metals with a user friendly interface with
 
-1. Objectives : 
-  * a) Electromagnetic Sorting
-  * b) Separating Metals and Non Metals
 
-2. Constraints :
-  * a) Affordable and Non portable 
-  * b) Separate bins to collect metals and non metals 
-  * c) Durable and safe 
-  * d) Automatic 
-  * e) Userfriendly
-3. Functions :
-  * a) On/off indication
+  
 
 # MORPHOLOGICAL CHART
 |Serial No.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
